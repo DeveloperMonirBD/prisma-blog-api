@@ -1,12 +1,30 @@
 # 📝 Prisma Blog API
+<p align="center">
+  A Modern, Scalable & Type-Safe Blog Management REST API
+</p>
 
-\<p align="center">   A Modern, Scalable & Type-Safe Blog Management REST API \</p>
+<p align="center">
+  Built with Node.js, Express.js, TypeScript, Prisma ORM & PostgreSQL
+</p>
 
-\<p align="center">   Built with Node.js, Express.js, TypeScript, Prisma ORM & PostgreSQL \</p>
+<p align="center">
+  <a href="https://prisma-blog-api.vercel.app/">
+    <img src="https://img.shields.io/badge/Live%20API-Visit%20Project-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live API" />
+  </a>
+  <a href="https://github.com/DeveloperMonirBD/prisma-blog-api">
+    <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-\<p align="center">   \<a href="[https://prisma-blog-api.vercel.app/](https://prisma-blog-api.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live%20API-Visit%20Project-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20API-Visit%20Project-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live API"/>   \</a>   \<a href="[https://github.com/DeveloperMonirBD/prisma-blog-api](https://github.com/DeveloperMonirBD/prisma-blog-api)">     \<img src="[https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Express.js-5-000000?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-5-000000?style=flat-square\&logo=express\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/TypeScript-7-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-7-3178C6?style=flat-square\&logo=typescript\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Prisma-7-2D3748?style=flat-square&logo=prisma&logoColor=white](https://img.shields.io/badge/Prisma-7-2D3748?style=flat-square\&logo=prisma\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Better%20Auth-Authentication-000000?style=flat-square](https://img.shields.io/badge/Better%20Auth-Authentication-000000?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/Zod-Validation-3E67B1?style=flat-square](https://img.shields.io/badge/Zod-Validation-3E67B1?style=flat-square)"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-5-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/TypeScript-7-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Prisma-7-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Better%20Auth-Authentication-000000?style=flat-square" alt="Better Auth" />
+  <img src="https://img.shields.io/badge/Zod-Validation-3E67B1?style=flat-square" alt="Zod" />
+</p>
 
 ---
 
@@ -605,9 +623,19 @@ The API is deployed on **Vercel**, with PostgreSQL configured as the database.
 
 ## 👨‍💻 Author
 
-\<p align="center">   \<strong>Monir\</strong>\<br/>   Full-Stack Web Developer in Progress \</p>
+<p align="center">
+  <strong>Monir</strong><br />
+  Full-Stack Web Developer in Progress
+</p>
 
-\<p align="center">   \<a href="[https://github.com/DeveloperMonirBD](https://github.com/DeveloperMonirBD)">     \<img src="[https://img.shields.io/badge/GitHub-DeveloperMonirBD-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-DeveloperMonirBD-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/DeveloperMonirBD">
+    <img src="https://img.shields.io/badge/GitHub-DeveloperMonirBD-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
